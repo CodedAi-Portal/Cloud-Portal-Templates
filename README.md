@@ -21,6 +21,22 @@ Create these accounts first. Each is free to join, and you can do it from your p
 
 Free tiers change, so check each site's current limits.
 
+## How long will it take?
+
+Roughly **an hour** the first time, and you can do it in pieces. Everything saves as you go.
+
+| Part | About |
+|---|---|
+| Creating your accounts (Supabase, OpenAI and billing) | 10 to 15 minutes |
+| Supabase project and pasting the SQL | 10 minutes |
+| Deploying to Netlify and filling in the four boxes | 10 minutes, plus a couple of minutes while it builds |
+| Supabase settings, your account and the Setup check | 10 to 15 minutes |
+| Adding your five files and importing memories | 10 to 20 minutes, depending on their size |
+
+Gathering your Continuity Pack files is separate and can take longer, so it's worth starting that first. Waiting for your ChatGPT export to arrive can take up to a week.
+
+The one part to do in a single sitting is the deploy and the Setup check, because that's where anything that needs fixing will show up.
+
 ## Before you start: your Companion Continuity Pack
 
 Gather these five files while you still have access to your companion's current model. Each one goes into a box in the portal later.
