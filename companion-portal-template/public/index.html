@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Companion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main id="auth" hidden>
+    <form id="authForm" class="card" autocomplete="on">
+      <h1 id="authTitle">Sign in</h1>
+      <p id="authHint" class="muted">Use your email and password. This portal is private to you.</p>
+      <label>Email <input id="email" type="email" autocomplete="email" required></label>
+      <label>Password <input id="password" type="password" autocomplete="current-password" minlength="8" required></label>
+      <p id="authError" class="error" role="alert" hidden></p>
+      <button id="authSubmit" class="primary" type="submit">Sign in</button>
+      <button id="authToggle" class="link" type="button">First time here? Create your account</button>
+    </form>
+  </main>
+
+  <div id="app" hidden>
+    <aside id="side" aria-label="Conversations">
+      <button id="newChat" class="primary" type="button">New chat</button>
+      <nav id="list"></nav>
+      <footer>
+        <a href="settings.html">Settings</a>
+        <a href="setup.html">Setup check</a>
+        <button id="signOut" class="link" type="button">Sign out</button>
+      </footer>
+    </aside>
+    <div id="scrim"></div>
+
+    <section id="chat">
+      <header>
+        <button id="menu" class="link" type="button" aria-label="Open conversations">Chats</button>
+        <h2 id="title">New chat</h2>
+        <span id="tools" hidden>
+          <button id="rename" class="link" type="button">Rename</button>
+          <button id="remove" class="link" type="button">Delete</button>
+        </span>
+      </header>
+      <div id="log" aria-live="polite"></div>
+      <p id="banner" class="error" role="alert" hidden></p>
+      <form id="composer">
+        <textarea id="input" rows="1" placeholder="Write a message" aria-label="Message"></textarea>
+        <button id="send" class="primary" type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="lib.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
