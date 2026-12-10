@@ -2,7 +2,7 @@
 
 A simple, private chat space of your own, where you can keep talking with your companion using a model through OpenAI's API. You build it in your own accounts, so nobody else hosts it, sees your chats or holds your keys.
 
-It works from a phone. You don't need to install anything or touch any code.
+It works from a phone or laptop. You don't need to install anything or touch any code.
 
 **Start at the top of the setup steps and go in order.** The Deploy button is in step 5, once you have the keys it asks for.
 
