@@ -1,0 +1,11 @@
+[build]
+  command = "cp schema.sql public/schema.sql"
+  publish = "public"
+  functions = "netlify/functions"
+
+# Netlify shows these as a form when someone taps the Deploy to Netlify button.
+[template.environment]
+  SUPABASE_URL = "Your Supabase project URL (Project Settings > API)"
+  SUPABASE_ANON_KEY = "Your Supabase anon public key (Project Settings > API)"
+  OPENAI_API_KEY = "Your OpenAI API key"
+  OPENAI_MODEL = "The model name you want to use"
