@@ -2,7 +2,7 @@
 
 A simple, private chat space of your own, where you can keep talking with your companion using a model through OpenAI's API. You build it in your own accounts, so nobody else hosts it, sees your chats or holds your keys.
 
-It works from a phone or laptop. You don't need to install anything or touch any code.
+It works from a phone. You don't need to install anything or touch any code.
 
 **Start at the top of the setup steps and go in order.** The Deploy button is in step 5, once you have the keys it asks for.
 
@@ -72,7 +72,7 @@ Open **Project Settings**, then **API** (or **API Keys**). Copy:
 ### 3. Create the database tables
 1. In Supabase, open **SQL Editor** and choose **New query**.
 2. In this repository, open **schema.sql**, press the copy button at the top right of the file, and paste it into the query box.
-3. Press **Run**. "Success. No rows returned" means it worked.
+3. Press **Run**. "Success. No rows returned" means it worked. If it says something "already exists", the script has already run once, and that's fine.
 
 ### 4. Get an OpenAI API key
 1. Go to platform.openai.com and sign in.
@@ -136,6 +136,7 @@ Now go back to the chat and say hello. 💛
 |---|---|
 | Blank page, or sent to the Setup check | A Netlify value is missing. Follow the red crosses. |
 | "Database error" | Step 3 hasn't been run, or didn't finish. Run `schema.sql` again. |
+| "Supabase is refusing access" (401 or 403) | Run the permission lines at the end of `schema.sql` (the three lines starting with `grant`) in the SQL Editor. |
 | "Login has expired" | Sign in again. |
 | "OpenAI did not accept the API key" | Check `OPENAI_API_KEY` in Netlify, then trigger a deploy. |
 | "No credit" | Add billing or credit in your OpenAI account. |

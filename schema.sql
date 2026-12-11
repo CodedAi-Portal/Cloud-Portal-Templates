@@ -64,3 +64,9 @@ as $$
   order by ts_rank(search, to_tsquery('english', q)) desc
   limit n;
 $$;
+
+-- Permissions: newer Supabase projects no longer open new tables to the API automatically,
+-- so signed-in users must be granted access. Anonymous visitors get nothing.
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.documents, public.memories, public.conversations, public.messages to authenticated;
+grant execute on function public.search_memories(text, int) to authenticated;
